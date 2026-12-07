@@ -1,0 +1,9 @@
+#tirada {
+    display: flex;
+    gap: 1rem;
+}
+
+.carta {
+    padding: 1rem;
+    border: 1px solid #ccc;
+}
