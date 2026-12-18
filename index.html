@@ -7,10 +7,22 @@
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-    <h1>Etteilla</h1>
-    <button id="boton-tirada">Hacer tirada</button>
-    <div id="tirada"></div>
-
+    <main>
+        <section id="inicio">
+            <h1>ETTEILLA</h1>
+            <p>No busques la respuesta, encuentra tu perspectiva.</p>
+            <p>Hay preguntas que merecen más una reflexión que una respuesta rápida.</p>
+            <form>
+                <label for="situacion">¿Qué situación quieres explorar?</label>
+                <textarea id="situacion" name="situacion"></textarea>
+                <button type="submit">Comenzar reflexión</button>
+            </form>
+        </section> 
+        <section id="pantalla-tirada">   
+            <button id="boton-tirada">Hacer tirada</button>
+            <div id="tirada"></div>
+        </section>
+    </main>
     <script src="js/cartas.js"></script>
     <script src="js/tirada.js"></script>
 </body>
