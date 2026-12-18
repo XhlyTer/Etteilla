@@ -1,3 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap");
+
+:root {
+    /*Paleta oficial*/
+    --obsidiana: #191817;
+    --crema: #F0E8DC;
+    --cobre: #E07A4F;
+    --verde-mineral: #183D36;
+    --esmeralda: #286454;
+    --topo: #A99B8C;
+    --grafito: #35302C;
+
+    /*Tipografías*/
+    --furnte-titulos: "Space Grotesk", sans-serif;
+    --fuente-texto: "Inter", sans-serif;
+
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--fuente-texto);
+    color: var(--crema);
+    background: radial-gradient(circle at 30% 20%, var(--esmeralda), var(--verde-mineral) 45%, var(--obsidiana) 90%);
+}
+
+h1, h2 {
+    font-family: var(--furnte-titulos);
+}
+
 #tirada {
     display: flex;
     gap: 1rem;
@@ -5,5 +35,5 @@
 
 .carta {
     padding: 1rem;
-    border: 1px solid #ccc;
+    border: 1px solid var(--grafito);
 }
