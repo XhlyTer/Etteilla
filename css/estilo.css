@@ -37,3 +37,78 @@ h1, h2 {
     padding: 1rem;
     border: 1px solid var(--grafito);
 }
+
+#inicio {
+    box-sizing: border-box;
+    min-height: 100vh;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#inicio h1 {
+    font-size: 0.9rem;
+    letter-spacing: 0.4em;
+    font-weight: 500;
+    color: var(--topo);
+    margin: 0 0 2rem;
+}
+
+.lema {
+    font-family: var(--fuente-titulos);
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0 0 1rem;
+}
+
+.subtitulo {
+    color: var(--topo);
+    margin: 0;
+}
+
+#inicio form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 3rem;
+}
+
+#inicio textarea {
+    min-height: 6rem;
+    padding: 0.75rem;
+    font: inherit;
+    color: var(--crema);
+    background: rgba(25, 24, 23, 0.5);
+    border: none;
+    border-bottom: 1px solid var(--topo);
+    resize: vertical;
+}
+
+#inicio textarea:focus {
+    outline: 2px solid var(--cobre);
+    outline-offset: 2px;
+}
+
+#inicio button {
+    align-self: flex-start;
+    padding: 0.9rem 1.75rem;
+    font-family: var(--fuente-titulos);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--obsidiana);
+    background: var(--cobre);
+    border: none;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+#inicio button:hover {
+    filter: brightness(1.1);
+}
+
+[hidden] {
+    display: none !important;
+}
