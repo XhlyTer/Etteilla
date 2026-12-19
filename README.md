@@ -20,7 +20,7 @@ Es una reinterpretación propia de los 22 arcanos mayores, con nombres, signific
 
 - [x] Tirada de tres cartas sin repetición
 - [x] Cada carta muestra su pregunta de reflexión
-- [ ] Identidad visual y diseño de las pantallas
+- [x] Identidad visual y diseño de las pantallas
 - [ ] Responder a cada pregunta y ver una síntesis final
 - [ ] Diario de reflexiones guardado en el propio dispositivo
 
