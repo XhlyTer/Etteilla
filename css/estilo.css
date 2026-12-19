@@ -41,7 +41,8 @@ h1, h2 {
     border: 1px solid var(--grafito);
 }
 
-#inicio {
+#inicio,
+#pantalla-tirada {
     box-sizing: border-box;
     min-height: 100vh;
     max-width: 40rem;
@@ -95,11 +96,10 @@ h1, h2 {
     outline: 2px solid var(--cobre);
     outline-offset: 2px;
 }
-
-#inicio button {
+.boton {
     align-self: flex-start;
     padding: 0.9rem 1.75rem;
-    font-family: var(--fuente-titulos);
+    font-family: var(--fuente-texto);
     font-size: 1rem;
     font-weight: 500;
     color: var(--obsidiana);
@@ -109,7 +109,7 @@ h1, h2 {
     transition: filter 0.2s;
 }
 
-#inicio button:hover {
+.boton:hover {
     filter: brightness(1.1);
 }
 
