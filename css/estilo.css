@@ -21,7 +21,10 @@ body {
     min-height: 100vh;
     font-family: var(--fuente-texto);
     color: var(--crema);
-    background: radial-gradient(circle at 30% 20%, var(--esmeralda), var(--verde-mineral) 45%, var(--obsidiana) 90%);
+    background: 
+        linear-gradient(rgba(25, 24, 23, 0.65), rgba(25, 24, 23, 0.85)),
+        url("../img/background.webp") center / cover no-repeat,
+        var(--obsidiana);
 }
 
 h1, h2 {
