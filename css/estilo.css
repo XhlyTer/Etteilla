@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap");
 
 :root {
     /*Paleta oficial*/
@@ -11,7 +11,7 @@
     --grafito: #35302C;
 
     /*Tipografías*/
-    --furnte-titulos: "Space Grotesk", sans-serif;
+    --furnte-titulos: "Cormorant Garamond", serif;
     --fuente-texto: "Inter", sans-serif;
 
 }
@@ -62,7 +62,8 @@ h1, h2 {
 
 .lema {
     font-family: var(--fuente-titulos);
-    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
     line-height: 1.1;
     margin: 0 0 1rem;
 }
