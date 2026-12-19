@@ -33,12 +33,33 @@ h1, h2 {
 
 #tirada {
     display: flex;
-    gap: 1rem;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
 }
 
 .carta {
-    padding: 1rem;
-    border: 1px solid var(--grafito);
+    flex: 1;
+    padding: 1.75rem 1.5rem;
+    background: rgba(25, 24, 23, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+.carta h2 {
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+.carta p {
+    margin: 0;
+    line-height: 1.6;
+    color: var(--topo);
+}
+
+@media (max-width: 700px) {
+    #tirada {
+        flex-direction: column;
+    }
 }
 
 #inicio,
@@ -51,6 +72,10 @@ h1, h2 {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+#pantalla-tirada {
+    max-width: 60rem;
 }
 
 #inicio h1 {
