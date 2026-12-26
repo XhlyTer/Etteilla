@@ -78,6 +78,17 @@ h1, h2 {
     max-width: 60rem;
 }
 
+#situacion-elegida {
+    max-width: 40rem;
+    margin: 0 0 2rem;
+    font-family: var(--fuente-titulos);
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.3;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
 #inicio h1 {
     font-family: var(--fuente-texto);
     font-size: 0.9rem;
