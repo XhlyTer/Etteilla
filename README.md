@@ -6,6 +6,8 @@ Etteilla es una aplicación web que usa el lenguaje simbólico del tarot como he
 
 Las cartas no responden por ti: te ayudan a tener un diálogo socrático contigo mismo.
 
+**[Ver Etteilla online](https://xhlyter.github.io/Etteilla/)**
+
 ## Por qué este proyecto
 
 Soy estudiante de 2.º de Desarrollo de Aplicaciones Web y tengo formación en diseño gráfico y motion graphics. Etteilla es un proyecto personal para aprender a construir un producto digital completo, desde la identidad visual hasta el código, y para practicar un flujo de trabajo real con Git y GitHub.
@@ -19,7 +21,7 @@ Es una reinterpretación propia de los 22 arcanos mayores, con nombres, signific
 ## Estado actual
 
 - [x] Tirada de tres cartas sin repetición
-- [x] Cada carta muestra su pregunta de reflexión
+- [x] Cada carta muestra su pregunta de reflexión 
 - [x] Identidad visual y diseño de las pantallas
 - [ ] Responder a cada pregunta y ver una síntesis final
 - [ ] Diario de reflexiones guardado en el propio dispositivo
